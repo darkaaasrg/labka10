@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/input_screen.dart'; // Імпортуємо наш перший екран
+import 'screens/input_screen.dart';
 
 void main() {
   runApp(const MyApp());
